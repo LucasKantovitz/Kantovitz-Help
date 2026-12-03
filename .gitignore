@@ -1,0 +1,14 @@
+# Segredos e configurações locais (nunca vão para o git)
+.env
+.env.*
+!.env.example
+
+# Bibliotecas baixadas
+node_modules/
+
+# Rascunho dos agentes (registro de progresso do plano)
+.superpowers/
+
+# Sistema
+.DS_Store
+Thumbs.db
